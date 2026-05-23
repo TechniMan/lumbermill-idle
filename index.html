@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="en-GB">
+
+<head>
+    <title>Lumbermill Idle</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <h1>Lumbermill Idle</h1>
+
+    <div id="container">
+        <div id="stats" class="cell">
+            Logs: <span id="stats-logs"></span> |
+            Money: 0 |
+            Workers: 5 |
+            On break: 0
+        </div>
+
+        <div id="forest" class="cell">
+            <button id="forest-button" class="big">&#x1f332;</button><br />
+            <progress id="forest-progress" max="10" value="0"></progress><br />
+            Assigned: n/a<br />
+            On break: n/a
+        </div>
+
+        <div id="sawmill" class="cell">
+            <button class="big">&#x1fa9a;</button><br />
+            <progress max="10" value="0"></progress><br />
+            Assigned: n/a<br />
+            On break: n/a
+        </div>
+
+        <div id="seeding" class="cell">
+            <button class="big">&#x1f331;</button><br />
+            <progress max="10" value="undefined"></progress><br />
+            Assigned: n/a<br />
+            On break: n/a
+        </div>
+
+        <div id="break-station" class="cell">
+            <button class="big">&#x1fad6;</button><br />
+            <progress max="10" value="undefined"></progress><br />
+            Assigned: n/a<br />
+            <!-- On break: n/a -->
+        </div>
+
+        <div id="workers-list" class="cell">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Job</th>
+                        <th>Name</th>
+                        <th>Happ</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>
+                            <select>
+                                <option value="unassigned">&#x1f937;</option>
+                                <option value="forest">&#x1f332;</option>
+                                <option value="sawmill">&#x1fa9a;</option>
+                                <option value="break-station">&#x1fad6;</option>
+                                <option value="seeding">&#x1f331;</option>
+                            </select>
+                        </td>
+                        <td>Jim</td>
+                        <td>99%</td>
+                    </tr>
+                    <tr>
+                        <td>..</td>
+                        <td>Jim</td>
+                        <td>99%</td>
+                    </tr>
+                    <tr>
+                        <td>..</td>
+                        <td>Jim</td>
+                        <td>99%</td>
+                    </tr>
+                    <tr>
+                        <td>..</td>
+                        <td>Jim</td>
+                        <td>99%</td>
+                    </tr>
+                    <tr>
+                        <td>&#x2615;</td>
+                        <td>Jim</td>
+                        <td>99%</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <button>+ Hire a worker</button>
+                        </td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
