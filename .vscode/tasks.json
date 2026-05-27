@@ -6,7 +6,8 @@
         {
             "label": "python serve",
             "type": "shell",
-            "command": "python -m http.server 8080"
+            "command": "python -m http.server 8080",
+            "problemMatcher": []
         }
     ]
 }

@@ -3,6 +3,10 @@
     padding: 16px;
     text-align: center;
 }
+.wip {
+    border: 1px dashed magenta;
+    color: magenta;
+}
 
 body {
     margin: 0;

@@ -13,10 +13,11 @@
 
     <div id="container">
         <div id="stats" class="cell">
-            Logs: <span id="stats-logs"></span> |
-            Money: 0 |
-            Workers: 5 |
-            On break: 0
+            <span id="stats-logs"></span> |
+            <span id="stats-planks"></span> |
+            <span id="stats-money"></span> |
+            <span id="stats-workers"></span> |
+            <span id="stats-break"></span>
         </div>
 
         <div id="forest" class="cell">
@@ -27,27 +28,27 @@
         </div>
 
         <div id="sawmill" class="cell">
-            <button class="big">&#x1fa9a;</button><br />
-            <progress max="10" value="0"></progress><br />
+            <button id="sawmill-button" class="big">&#x1fa9a;</button><br />
+            <progress id="sawmill-progress" max="10" value="0"></progress><br />
             Assigned: n/a<br />
             On break: n/a
         </div>
 
-        <div id="seeding" class="cell">
+        <div id="seeding" class="cell wip">
             <button class="big">&#x1f331;</button><br />
             <progress max="10" value="undefined"></progress><br />
             Assigned: n/a<br />
             On break: n/a
         </div>
 
-        <div id="break-station" class="cell">
+        <div id="break-station" class="cell wip">
             <button class="big">&#x1fad6;</button><br />
             <progress max="10" value="undefined"></progress><br />
             Assigned: n/a<br />
             <!-- On break: n/a -->
         </div>
 
-        <div id="workers-list" class="cell">
+        <div id="workers-list" class="cell wip">
             <table>
                 <thead>
                     <tr>
